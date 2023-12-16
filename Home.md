@@ -1,0 +1,1 @@
+![he's thinking](https://i.ytimg.com/vi/JbIoGhDysYg/maxresdefault.jpg)
